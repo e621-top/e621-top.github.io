@@ -2,9 +2,8 @@
 const title = 'e621-top';
 const description = 'Automatically updated top of artists and characters by number of posts on e621.net';
 const logo = useBaseURL('/img/logo-top.png');
-
 useHead({
-  titleTemplate: t => (t ? `${t} - ` : '') + title,
+  titleTemplate: chunk => (chunk ? `${chunk} - ` : '') + title,
   meta: [{ name: 'description', content: description }],
   htmlAttrs: { 'lang': 'en', 'data-bs-theme': 'dark' },
   link: [{ rel: 'canonical', href: useAbsoluteURL() }],

@@ -1,26 +1,27 @@
-type Category = 'artist' | 'character';
+export type Category = 'artist' | 'character';
 
-interface Tag {
+export interface Tag {
   id: number
   name: string
   post_count: number
+  post_counts: number[]
   created_at: string
   position: number
   post_delta?: number
   local?: number
 }
 
-interface TagCount {
+export interface TagCount {
   name: string
   post_count: number
 }
 
-interface Data {
+export interface Data {
   updated_at: Date
   tags: Tag[]
 }
 
-interface FavoriteTags {
+export interface FavoriteTags {
   artist: TagCount[]
   character: TagCount[]
 }

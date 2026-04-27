@@ -6,7 +6,7 @@
     "source.organizeImports": "explicit"
   },
   "editor.tabSize": 2,
-  "typescript.tsdk": "node_modules/typescript/lib",
+  "js/ts.tsdk.path": "node_modules/typescript/lib",
   "html.format.extraLiners": "body, /html", // Conflicts with <Head/>
   "html.format.wrapAttributes": "preserve",
   "html.format.wrapLineLength": 150,
@@ -20,5 +20,5 @@
     "javascript",
     "typescript"
   ],
-  "eslint.useFlatConfig": true
+  "eslint.useFlatConfig": true,
 }
