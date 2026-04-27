@@ -7,7 +7,8 @@ export interface Tag {
   post_counts: number[]
   created_at: string
   position: number
-  post_delta?: number
+  post_delta_day?: number
+  post_delta_week?: number
   local?: number
 }
 

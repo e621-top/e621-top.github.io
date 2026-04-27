@@ -15,6 +15,7 @@ interface Props {
       <col style="width:auto">
       <col style="width:5rem">
       <col style="width:1rem">
+      <col style="width:1rem">
     </colgroup>
     <thead>
       <tr>
@@ -30,8 +31,11 @@ interface Props {
         <th scope="col">
           Count
         </th>
-        <th v-tooltip title="Change since last update" scope="col">
-          ∆
+        <th v-tooltip title="Change in last day" scope="col">
+          ∆D
+        </th>
+        <th v-tooltip title="Change in last 7 days" scope="col">
+          ∆W
         </th>
       </tr>
     </thead>
@@ -49,7 +53,8 @@ interface Props {
           </NuxtLink>
         </td>
         <td>{{ tag.post_count }}</td>
-        <td>{{ (tag?.post_delta ?? 0) > 0 ? "+" : "" }}{{ tag.post_delta ?? "-" }}</td>
+        <td>{{ (tag?.post_delta_day ?? 0) > 0 ? "+" : "" }}{{ tag.post_delta_day ?? "-" }}</td>
+        <td>{{ (tag?.post_delta_week ?? 0) > 0 ? "+" : "" }}{{ tag.post_delta_week ?? "-" }}</td>
       </tr>
     </tbody>
   </table>
