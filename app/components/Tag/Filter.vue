@@ -40,7 +40,8 @@ clear();
           Hide MLP
         </label>
       </div>
-      <div class="btn-group ms-auto">
+      <TagSort class="ms-auto" />
+      <div class="btn-group ms-1">
         <button class="btn btn-primary" @click="apply">
           Apply
         </button>
