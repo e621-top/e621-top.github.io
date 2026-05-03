@@ -21,8 +21,3 @@ export interface Data {
   updated_at: Date
   tags: Tag[]
 }
-
-export interface FavoriteTags {
-  artist: TagCount[]
-  character: TagCount[]
-}

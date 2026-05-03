@@ -43,7 +43,7 @@ onMounted(() => {
 <template>
   <div class="container p-3">
     <Title>Favorites Top</Title>
-    <ClientOnly id="input" class="font-monospace m-auto">
+    <ClientOnly>
       <div class="input-group mb-1">
         <span id="inputPageLimit" v-tooltip class="input-group-text" title="Number of pages to search">Page Limit</span>
         <input v-model="pageLimit" :disabled="pending" type="number" class="form-control" aria-label="Page Limit" aria-describedby="inputPageLimit">
