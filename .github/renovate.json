@@ -1,25 +1,4 @@
 {
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended",
-    "group:allNonMajor",
-    ":semanticCommitTypeAll(chore)",
-    "schedule:quarterly"
-  ],
-  "rangeStrategy": "bump",
-  "packageRules": [
-    {
-      "groupName": "nuxt framework",
-      "groupSlug": "nuxt",
-      "matchPackageNames": [
-        "nuxt",
-        "nuxt3",
-        "/^@nuxt//"
-      ]
-    }
-  ],
-  "ignoreDeps": [
-    "node"
-  ],
-  "assigneesFromCodeOwners": true
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    "extends": ["github>Virenbar/renovate-config:nuxt.json"]
 }
